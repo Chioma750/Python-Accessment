@@ -1,5 +1,6 @@
 # Write a function called count_occurrences(words) that accepts a list 
 # of words and returns a dictionary showing how many times each word appears.
+
 def count_occurrences(words):
     word_count = {} 
 
